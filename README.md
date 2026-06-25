@@ -1,6 +1,6 @@
 # Sistema de copias de seguridad incremental, distribuido y automatizado
 
-Trabajo de Fin de Grado — Grado en Informática (UAX).
+Trabajo de Fin de Grado — Grado en Ingeniería Informática (UAX).
 
 Sistema resiliente y automatizado de copias de seguridad **incrementales y cifradas** en un entorno **distribuido**, construido con **software libre** y hardware modesto. Orquestado con PowerShell sobre [Restic](https://restic.net) y una red privada [Tailscale](https://tailscale.com) (WireGuard).
 
@@ -73,4 +73,4 @@ powershell -ExecutionPolicy Bypass -File .\Backup_Restic.ps1
 
 ## Autor
 
-Vicente Quesada Camón — Trabajo de Fin de Grado, Grado en Informática, UAX.
+Vicente Quesada Camón — Trabajo de Fin de Grado, Grado en Ingeniería Informática, UAX.
